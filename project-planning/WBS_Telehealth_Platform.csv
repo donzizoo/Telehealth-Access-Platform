@@ -1,0 +1,8 @@
+Task Hierarchy, Duration (weeks), Dependencies, Resource Allocation, Cost (£)
+Project Initiation, 1, , PM, 1500
+Requirements Gathering, 1, Project Initiation, BA, 2500
+Architecture Design, 1, Requirements Gathering, DA, 3000
+Development Phase, 4, Architecture Design, DA, 7000
+Testing Phase, 2, Development Phase, DA, 4000
+Deployment, 1, Testing Phase, PM, 1000
+Project Closure, 1, Deployment, PM, 1000
